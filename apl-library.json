@@ -3,7 +3,7 @@
  "package": "reuse",
  "version": "1.0.0",
  "title": "مكتبة reuse للغة APL",
- "description": "مكتبة reuse للغة APL. كلمات عربية للغة APL تلف حزمة reuse.",
+ "description": "التحقق من تراخيص المشاريع وحقوقها بأسماء عربية: الوسوم والتقارير.",
  "entry": "reuse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
